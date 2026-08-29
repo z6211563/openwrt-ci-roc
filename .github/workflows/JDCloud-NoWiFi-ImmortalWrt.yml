@@ -3,8 +3,8 @@ name: JDCloud-NoWiFi-ImmortalWrt
 on:
   workflow_dispatch:
   workflow_call:
-  # schedule:
-  #   - cron: "0 18 * * *"
+   schedule:
+     - cron: "0 18 * * 5"
 
 permissions:
   contents: read
