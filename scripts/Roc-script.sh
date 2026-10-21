@@ -338,3 +338,6 @@ fi
 
 ./scripts/feeds update -i -a
 ./scripts/feeds install -a
+
+rm -f feeds/packages/net/miniupnpd/patches/020-descr-filter-fix.patch
+rm -f package/miniupnpd/patches/020-descr-filter-fix.patch 2>/dev/null || true
